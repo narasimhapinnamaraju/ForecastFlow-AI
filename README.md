@@ -40,6 +40,9 @@ ForecastFlow AI is a professional full-stack platform leveraging Machine Learnin
 2. Install dependencies: `pip install -r requirements.txt`
 3. Launch FastAPI server: `uvicorn main:app --reload`
 
+### option 3: Run by this link
+https://forecastflow-ai.onrender.com/
+
 ## Forecasting Methodology
 
 The core engine uses a combination of Linear Regression for baseline growth tracking interwoven with seasonal error correction matrices. This ensures robust forecasting resistant to missing dates while remaining extraordinarily fast in a live Node/Typescript environment. 
